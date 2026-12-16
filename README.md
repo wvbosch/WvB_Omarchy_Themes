@@ -46,6 +46,28 @@ omarchy theme set airwolf
 omarchy theme bg next      # cycle wallpapers within the current theme
 ```
 
+## Animated wallpaper (all themes)
+
+Every theme includes the seamless 1080p30 **Airwolf Desert Intercept** animated wallpaper as its first background (`00-airwolf-intercept`):
+
+- Still / picker thumbnail / lock-screen & battery fallback: `backgrounds/00-airwolf-intercept.jpg`
+- Seamless looping video (played automatically by Omarchy OWE when plugged in with animations enabled): `backgrounds/loops/00-airwolf-intercept.mp4`
+
+To pull and apply on your Omarchy machine:
+
+```bash
+cd ~/WvB_Omarchy_Themes
+git pull
+./restore.sh
+omarchy theme set airwolf   # or any of your 7 themes
+```
+
+To force the loop video directly (e.g. on battery):
+
+```bash
+omarchy theme bg set ~/.config/omarchy/themes/airwolf/backgrounds/loops/00-airwolf-intercept.mp4
+```
+
 ## Adding a new theme later
 
 Drop a new folder into `themes/<slug>/` with at least `colors.toml` and (optionally) a `backgrounds/` directory, commit, and push. The restore script picks up anything under `themes/`.
